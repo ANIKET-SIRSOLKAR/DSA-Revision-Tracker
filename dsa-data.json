@@ -1,9 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-21T06:22:01.348Z",
-  "done": {
-    "https://leetcode.com/problems/contains-duplicate/": true
-  },
+  "updatedAt": "2026-12-21T06:22:02.908Z",
+  "done": {},
   "notes": {
     "https://leetcode.com/problems/contains-duplicate/": {
       "logic": "Hello",

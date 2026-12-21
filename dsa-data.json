@@ -1,7 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-21T08:40:46.736Z",
-  "done": {},
+  "updatedAt": "2026-12-21T08:40:55.022Z",
+  "done": {
+    "https://leetcode.com/problems/contains-duplicate/": true
+  },
   "notes": {
     "https://leetcode.com/problems/contains-duplicate/": {
       "logic": "we will be using the hashSet to reduce the loopup time from O(N) to O(1).",

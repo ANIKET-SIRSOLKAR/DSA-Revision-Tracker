@@ -1,12 +1,13 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-21T09:55:48.824Z",
+  "updatedAt": "2026-12-21T10:00:57.756Z",
   "done": {
     "https://leetcode.com/problems/contains-duplicate/": true,
     "https://leetcode.com/problems/intersection-of-two-arrays/": true,
     "https://leetcode.com/problems/distribute-candies/": true,
     "https://leetcode.com/problems/unique-email-addresses/": true,
-    "https://leetcode.com/problems/first-unique-character-in-a-string/": true
+    "https://leetcode.com/problems/first-unique-character-in-a-string/": true,
+    "https://leetcode.com/problems/unique-number-of-occurrences/": true
   },
   "notes": {
     "https://leetcode.com/problems/contains-duplicate/": {

@@ -1,6 +1,13 @@
 {
   "version": 1,
-  "updatedAt": null,
+  "updatedAt": "2026-12-21T06:08:35.333Z",
   "done": {},
-  "notes": {}
+  "notes": {
+    "https://leetcode.com/problems/contains-duplicate/": {
+      "logic": "Hello",
+      "time": "o(1)",
+      "space": "O(1)",
+      "extra": ""
+    }
+  }
 }

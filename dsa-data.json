@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-21T13:20:11.693Z",
+  "updatedAt": "2026-12-21T13:35:34.556Z",
   "done": {
     "https://leetcode.com/problems/contains-duplicate/": true,
     "https://leetcode.com/problems/intersection-of-two-arrays/": true,
@@ -59,6 +59,12 @@
       "logic": "Simple impl based question",
       "time": "O(N)",
       "space": "O(N)",
+      "extra": ""
+    },
+    "https://leetcode.com/problems/find-pivot-index/": {
+      "logic": "We can do solve this question with help of creating the 2 array prefixSum and suffixSum.\n\nIn another approach we can use left and right to pointer keep the sum of the leftSide and right side.",
+      "time": "O(N) for both",
+      "space": "A1: O(N) and A2: O(1)",
       "extra": ""
     }
   }

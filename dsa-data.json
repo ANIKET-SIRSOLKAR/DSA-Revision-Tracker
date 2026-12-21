@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-21T09:23:08.846Z",
+  "updatedAt": "2026-12-21T09:35:26.972Z",
   "done": {
     "https://leetcode.com/problems/contains-duplicate/": true,
     "https://leetcode.com/problems/intersection-of-two-arrays/": true,
@@ -23,6 +23,12 @@
       "logic": "we have to find the count of the unique candy,\n2 Approach, one is using the sorting the moving the duplicate element\nanother is using the hashmap",
       "time": "sort: O(N * logN), Set: O(N)",
       "space": "Sort O(1), Set: O(N)",
+      "extra": ""
+    },
+    "https://leetcode.com/problems/unique-email-addresses/": {
+      "logic": "Need to filter the input string array, and use the unique feature from hashSet",
+      "time": "O(N)",
+      "space": "O(N)",
       "extra": ""
     }
   }

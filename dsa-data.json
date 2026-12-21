@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-21T10:00:57.756Z",
+  "updatedAt": "2026-12-21T10:01:25.221Z",
   "done": {
     "https://leetcode.com/problems/contains-duplicate/": true,
     "https://leetcode.com/problems/intersection-of-two-arrays/": true,
@@ -38,6 +38,12 @@
       "logic": "Again we have to reduce the lookup time of the element, using the map which contains the element with count.",
       "time": "O(N)",
       "space": "O(N) or O(1) as alphabet are only 26",
+      "extra": ""
+    },
+    "https://leetcode.com/problems/unique-number-of-occurrences/": {
+      "logic": "Need to use the hashMap and hashSet of keep the count",
+      "time": "O(N)",
+      "space": "O(N)",
       "extra": ""
     }
   }

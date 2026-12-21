@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-21T10:01:25.221Z",
+  "updatedAt": "2026-12-21T10:03:34.121Z",
   "done": {
     "https://leetcode.com/problems/contains-duplicate/": true,
     "https://leetcode.com/problems/intersection-of-two-arrays/": true,
@@ -42,6 +42,12 @@
     },
     "https://leetcode.com/problems/unique-number-of-occurrences/": {
       "logic": "Need to use the hashMap and hashSet of keep the count",
+      "time": "O(N)",
+      "space": "O(N)",
+      "extra": ""
+    },
+    "https://leetcode.ca/2021-12-06-2083-Substrings-That-Begin-and-End-With-the-Same-Letter/": {
+      "logic": "This root of the problem is to find the how many time each char comes once we have the count we will use the formula n*n+1 / 2 and find how many words form by that char.",
       "time": "O(N)",
       "space": "O(N)",
       "extra": ""

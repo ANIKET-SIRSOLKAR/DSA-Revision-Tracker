@@ -1,8 +1,9 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-21T08:40:55.022Z",
+  "updatedAt": "2026-12-21T09:01:39.735Z",
   "done": {
-    "https://leetcode.com/problems/contains-duplicate/": true
+    "https://leetcode.com/problems/contains-duplicate/": true,
+    "https://leetcode.com/problems/intersection-of-two-arrays/": true
   },
   "notes": {
     "https://leetcode.com/problems/contains-duplicate/": {

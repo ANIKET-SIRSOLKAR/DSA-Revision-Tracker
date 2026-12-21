@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-21T09:35:29.357Z",
+  "updatedAt": "2026-12-21T09:55:46.290Z",
   "done": {
     "https://leetcode.com/problems/contains-duplicate/": true,
     "https://leetcode.com/problems/intersection-of-two-arrays/": true,
@@ -30,6 +30,12 @@
       "logic": "Need to filter the input string array, and use the unique feature from hashSet",
       "time": "O(N)",
       "space": "O(N)",
+      "extra": ""
+    },
+    "https://leetcode.com/problems/first-unique-character-in-a-string/": {
+      "logic": "Again we have to reduce the lookup time of the element, using the map which contains the element with count.",
+      "time": "O(N)",
+      "space": "O(N) or O(1) as alphabet are only 26",
       "extra": ""
     }
   }

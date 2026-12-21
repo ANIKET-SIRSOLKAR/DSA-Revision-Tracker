@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-21T13:35:34.556Z",
+  "updatedAt": "2026-12-21T13:35:37.658Z",
   "done": {
     "https://leetcode.com/problems/contains-duplicate/": true,
     "https://leetcode.com/problems/intersection-of-two-arrays/": true,
@@ -10,7 +10,8 @@
     "https://leetcode.com/problems/unique-number-of-occurrences/": true,
     "https://leetcode.ca/2021-12-06-2083-Substrings-That-Begin-and-End-With-the-Same-Letter/": true,
     "https://leetcode.com/problems/partition-array-into-k-distinct-groups/": true,
-    "https://www.geeksforgeeks.org/prefix-sum-array-implementation-applications-competitive-programming/": true
+    "https://www.geeksforgeeks.org/prefix-sum-array-implementation-applications-competitive-programming/": true,
+    "https://leetcode.com/problems/find-pivot-index/": true
   },
   "notes": {
     "https://leetcode.com/problems/contains-duplicate/": {

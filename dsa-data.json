@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T06:47:00.879Z",
+  "updatedAt": "2026-12-22T06:47:04.342Z",
   "done": {
     "https://leetcode.com/problems/contains-duplicate/": true,
     "https://leetcode.com/problems/intersection-of-two-arrays/": true,
@@ -13,7 +13,8 @@
     "https://www.geeksforgeeks.org/prefix-sum-array-implementation-applications-competitive-programming/": true,
     "https://leetcode.com/problems/find-pivot-index/": true,
     "https://leetcode.com/problems/range-sum-query-immutable/": true,
-    "https://leetcode.com/problems/product-of-array-except-self/": true
+    "https://leetcode.com/problems/product-of-array-except-self/": true,
+    "https://leetcode.com/problems/count-of-interesting-subarrays/": true
   },
   "notes": {
     "https://leetcode.com/problems/contains-duplicate/": {

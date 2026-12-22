@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T04:48:56.681Z",
+  "updatedAt": "2026-12-22T06:47:00.879Z",
   "done": {
     "https://leetcode.com/problems/contains-duplicate/": true,
     "https://leetcode.com/problems/intersection-of-two-arrays/": true,
@@ -80,6 +80,12 @@
       "logic": "We can do this with 2 ways using prefix and suffix multiplication, or we can do this with the help of greedy approch where we will keep the multiplication.",
       "time": "A1 O(N), A2 O(N)",
       "space": "A1 O(N), A2 O(1)",
+      "extra": ""
+    },
+    "https://leetcode.com/problems/count-of-interesting-subarrays/": {
+      "logic": "This is one of the good question where we are using the map to create the prefixSum",
+      "time": "O(N)",
+      "space": "O(N)",
       "extra": ""
     }
   }

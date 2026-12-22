@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-21T13:44:17.859Z",
+  "updatedAt": "2026-12-22T04:48:45.514Z",
   "done": {
     "https://leetcode.com/problems/contains-duplicate/": true,
     "https://leetcode.com/problems/intersection-of-two-arrays/": true,
@@ -73,6 +73,12 @@
       "logic": "Impl based questions",
       "time": "O(N)",
       "space": "O(N)",
+      "extra": ""
+    },
+    "https://leetcode.com/problems/product-of-array-except-self/": {
+      "logic": "We can do this with 2 ways using prefix and suffix multiplication, or we can do this with the help of greedy approch where we will keep the multiplication.",
+      "time": "A1 O(N), A2 O(N)",
+      "space": "A1 O(N), A2 O(1)",
       "extra": ""
     }
   }
